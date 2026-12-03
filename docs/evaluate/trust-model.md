@@ -115,10 +115,10 @@ Plan the initial holder before initialization.
 :::
 
 Role constants are defined on the smart contract reference pages, including
-[LineaRollup](/reference/smart-contracts/linearollup),
-[ZkEvmV2](/reference/smart-contracts/zkevmv2) (`OPERATOR_ROLE`),
-[LineaRollupPauseManager](/reference/smart-contracts/lib/linearolluppausemanager), and
-[RateLimiter](/reference/smart-contracts/messageservice/lib/ratelimiter)
+[LinethRollupBase](/reference/smart-contracts/rollup/linethrollupbase),
+[ZkEvmV2](/reference/smart-contracts/rollup/zkevmv2) (`OPERATOR_ROLE`),
+[LinethRollupPauseManager](/reference/smart-contracts/security/pausing/linethrolluppausemanager), and
+[RateLimiter](/reference/smart-contracts/security/limiting/ratelimiter)
 (`RATE_LIMIT_SETTER_ROLE`).
 Linea Mainnet deployed addresses are on [Contracts](https://docs.linea.build/network/build/contracts).
 

@@ -13,5 +13,5 @@ satisfies the interfaces its finalization design requires.
 See [Smart contracts](../../protocol/architecture/smart-contracts.md) for how the contracts fit the
 protocol.
 
-The sidebar groups this reference into interfaces, libraries, the rollup, the message service, and
-the token bridge.
+The sidebar follows the folder layout of the contract source: rollup, messaging, bridging, security,
+operational contracts, and shared libraries and interfaces.
