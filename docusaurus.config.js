@@ -61,6 +61,18 @@ const config = {
       {
         docs: {
           sidebarPath: require.resolve("./sidebars.js"),
+          // The smart contracts overview is already the category link, so drop it from the generated items.
+          sidebarItemsGenerator: async ({
+            defaultSidebarItemsGenerator,
+            ...args
+          }) =>
+            (await defaultSidebarItemsGenerator(args)).filter(
+              (item) =>
+                !(
+                  item.type === "doc" &&
+                  item.id === "reference/smart-contracts/index"
+                ),
+            ),
           // Set a base path separate from default /docs
           editUrl: "https://github.com/LFDT-Lineth/lineth-docs/tree/main/",
           path: "docs",

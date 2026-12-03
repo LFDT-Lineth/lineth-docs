@@ -4,6 +4,276 @@
   "trailingSlash": false,
   "routes": [
     {
+      "src": "^/reference/smart-contracts/interfaces/imessageservice/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/interfaces/imessageservice"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/ipausemanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/security/pausing/interfaces/ipausemanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/ipermissionsmanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/security/access/interfaces/ipermissionsmanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/iratelimiter/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/security/limiting/interfaces/iratelimiter"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/l1/il1messagemanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l1/interfaces/il1messagemanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/l1/il1messagemanagerv1/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l1/v1/interfaces/il1messagemanagerv1"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/l1/il1messageservice/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l1/interfaces/il1messageservice"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/l1/ilinearollup/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/rollup/interfaces/ilinethrollup"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/l1/iplonkverifier/?$",
+      "status": 308,
+      "headers": { "Location": "/reference/smart-contracts" }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/l1/izkevmv2/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/rollup/interfaces/izkevmv2"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/l2/il2messagemanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l2/interfaces/il2messagemanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/l2/il2messagemanagerv1/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l2/v1/interfaces/il2messagemanagerv1"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/interfaces/l2/il2messageservicev1/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l2/v1/interfaces/il2messageservicev1"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/lib/callforwardingproxy/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/proxies/callforwardingproxy"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/lib/l2messageservicepausemanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/security/pausing/l2messageservicepausemanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/lib/linearolluppausemanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/security/pausing/linethrolluppausemanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/lib/mimc/?$",
+      "status": 308,
+      "headers": { "Location": "/reference/smart-contracts/libraries/mimc" }
+    },
+    {
+      "src": "^/reference/smart-contracts/lib/pausemanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/security/pausing/pausemanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/lib/sparsemerkleproof/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/libraries/sparsemerkleproof"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/lib/tokenbridgepausemanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/security/pausing/tokenbridgepausemanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/lib/utils/?$",
+      "status": 308,
+      "headers": { "Location": "/reference/smart-contracts" }
+    },
+    {
+      "src": "^/reference/smart-contracts/linearollup/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/rollup/linethrollup"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/l1/l1messagemanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l1/l1messagemanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/l1/l1messageservice/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l1/l1messageservice"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/l1/v1/l1messagemanagerv1/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l1/v1/l1messagemanagerv1"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/l1/v1/l1messageservicev1/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l1/v1/l1messageservicev1"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/l2/l2messagemanager/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l2/l2messagemanager"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/l2/l2messageservice/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l2/l2messageservice"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/l2/v1/l2messagemanagerv1/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l2/v1/l2messagemanagerv1"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/l2/v1/l2messageservicev1/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/l2/v1/l2messageservicev1"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/lib/messagehashing/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/libraries/messagehashing"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/lib/ratelimiter/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/security/limiting/ratelimiter"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/lib/sparsemerkletreeverifier/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/libraries/sparsemerkletreeverifier"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/lib/timelock/?$",
+      "status": 308,
+      "headers": { "Location": "/reference/smart-contracts" }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/lib/transientstoragehelpers/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/libraries/transientstoragehelpers"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/messageservice/messageservicebase/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/messaging/messageservicebase"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/tokenbridge/bridgedtoken/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/bridging/token/bridgedtoken"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/tokenbridge/interfaces/itokenbridge/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/bridging/token/interfaces/itokenbridge"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/tokenbridge/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/reference/smart-contracts/bridging/token/tokenbridge"
+      }
+    },
+    {
+      "src": "^/reference/smart-contracts/zkevmv2/?$",
+      "status": 308,
+      "headers": { "Location": "/reference/smart-contracts/rollup/zkevmv2" }
+    },
+    {
       "src": "^/$",
       "has": [
         { "type": "header", "key": "accept", "value": ".*text/markdown.*" }
