@@ -56,7 +56,6 @@ task matches the skill's description:
 
 - **author-doc-page**: scaffold or draft a new documentation page to editorial standards.
 - **pr-content-review**: structured editorial pass before opening or merging a PR.
-- **linea-dependency-maintenance**: safe npm and GitHub Actions dependency updates.
 
 Skills apply the rule files by reference. If you're extending a skill or rule, keep each
 fact in exactly one file and link to it from everywhere else, rather than restating it.
