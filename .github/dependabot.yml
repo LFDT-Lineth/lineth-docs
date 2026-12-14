@@ -28,3 +28,28 @@ updates:
           - "github/*"
     cooldown:
       default-days: 7
+
+  # 2) npm
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "03:00"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "javascript"]
+    commit-message:
+      prefix: "deps(npm)"
+      include: "scope"
+    groups:
+      npm-minor-patch:
+        update-types: ["minor", "patch"]
+        patterns:
+          - "*"
+    ignore:
+      # typescript-eslint 8 supports TypeScript below 6.1 only.
+      # Remove when it supports TypeScript 7.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+    cooldown:
+      default-days: 7
