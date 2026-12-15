@@ -96,7 +96,7 @@
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vercel/node": "5.10.2",
-    "eslint": "9.39.5",
+    "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
     "eslint-import-resolver-typescript": "4.4.6",
     "eslint-plugin-import": "2.32.0",
