@@ -73,7 +73,7 @@
     "clsx": "2.1.1",
     "dotenv": "18.0.10",
     "fast-xml-parser": "5.12.1",
-    "github-slugger": "1.5.0",
+    "github-slugger": "2.0.0",
     "ignore": "7.0.17",
     "prism-react-renderer": "2.4.1",
     "raw-loader": "4.0.2",
