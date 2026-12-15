@@ -95,7 +95,6 @@
     "@eslint/js": "9.39.5",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vercel/node": "5.10.2",
     "eslint": "9.39.5",
     "eslint-config-prettier": "10.1.9",
     "eslint-import-resolver-typescript": "4.4.6",
@@ -119,16 +118,6 @@
     "npm": ">=12.2.1"
   },
   "overrides": {
-    "@vercel/nft": {
-      "glob": "14.0.6"
-    },
-    "@vercel/node": {
-      "path-to-regexp": "6.3.0",
-      "undici": "6.29.1"
-    },
-    "@vercel/static-config": {
-      "ajv": "8.20.0"
-    },
     "@typescript-eslint/typescript-estree": {
       "minimatch": "11.0.11"
     },
