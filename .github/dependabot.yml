@@ -46,10 +46,24 @@ updates:
         update-types: ["minor", "patch"]
         patterns:
           - "*"
+      # stylelint and stylelint-config-standard require matching majors,
+      # so a major for one can't install without the other.
+      stylelint-major:
+        update-types: ["major"]
+        patterns:
+          - "stylelint"
+          - "stylelint-*"
     ignore:
       # typescript-eslint 8 supports TypeScript below 6.1 only.
       # Remove when it supports TypeScript 7.
       - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+      # eslint-plugin-import, eslint-plugin-jsx-a11y, and eslint-plugin-react
+      # support ESLint up to 9 only, and @eslint/js 10 requires ESLint 10.
+      # Remove when all three plugins support ESLint 10.
+      - dependency-name: "eslint"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@eslint/js"
         update-types: ["version-update:semver-major"]
     cooldown:
       default-days: 7
