@@ -25,6 +25,6 @@ jobs:
         run: npm install -g npm@12.2.1
 
       - name: Build
-        uses: Consensys-Incorporated/github-actions/docs-build@9f524b06cf3e6b299381fff1e40b7f73bdfe27e2 # main
+        uses: Consensys-Incorporated/github-actions/docs-build@85c8f624930f8f75e2333a4e4664d0a07116fa09 # main
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
