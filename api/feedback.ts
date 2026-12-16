@@ -1,7 +1,18 @@
-import type { VercelRequest, VercelResponse } from "@vercel/node";
+import type { IncomingMessage, ServerResponse } from "node:http";
 import { sanitizeFeedbackText } from "./feedback-sanitize";
 
 // ---------- Types ----------
+
+// Vercel adds these to the Node.js request and response for files in `api/`.
+// Declared here because this file only needs the types.
+interface VercelRequest extends IncomingMessage {
+  body: unknown;
+}
+
+interface VercelResponse extends ServerResponse {
+  status(statusCode: number): VercelResponse;
+  json(jsonBody: unknown): VercelResponse;
+}
 
 interface FeedbackBody {
   page_url: string;
