@@ -25,7 +25,7 @@ jobs:
         run: npm install -g npm@12.2.1
 
       - name: Lint
-        uses: Consensys-Incorporated/github-actions/docs-lint-all@9f524b06cf3e6b299381fff1e40b7f73bdfe27e2 # main
+        uses: Consensys-Incorporated/github-actions/docs-lint-all@85c8f624930f8f75e2333a4e4664d0a07116fa09 # main
 
       - name: Check Markdown formatting
         run: npm run lint:md
